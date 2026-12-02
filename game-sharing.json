@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "publicationOrigin": "https://gwanghwafps-nkx4egjf.manus.game",
+  "title": "Gwanghwamoon FPS (광화문전투)",
+  "description": "High-intensity 3D tactical first-person shooter set in the heart of Gwanghwamun Square, Seoul — battle wolf- and boar-masked mercenaries, white Sentinel robots, turret Hounds, and a 3-phase Exo boss across 8 Onslaught waves or a 6-bot free-for-all Deathmatch.",
+  "defaultCaptions": {
+    "x": "Hold Gwanghwamun Square in Gwanghwamoon FPS (광화문전투) — 8 escalating survival waves, 6-bot Deathmatch, red-dot ADS, rapid shotgun, RPG-X, frags, tactical blade & 8s Overdrive!",
+    "facebook": "Fight across Gwanghwamun Square in Gwanghwamoon FPS (광화문전투) with King Sejong Statue, Admiral Yi Sun-sin Statue, Kyobo Building, and Gwanghwamun Gate.",
+    "reddit": "Gwanghwamoon FPS (광화문전투) — Browser 3D tactical FPS set in Gwanghwamun Square, Seoul with 8 survival waves + 6-bot Deathmatch",
+    "discord": "Drop into Gwanghwamun Square in **Gwanghwamoon FPS (광화문전투)** — 8 survival waves ending in a 3-phase boss + offline 6-bot free-for-all Deathmatch."
+  },
+  "assets": {
+    "og": {
+      "digest": "sha256:ca5d073dad40c1d5ce3fdb0c67c2f9e134867bdbea249919309772d85fbbc99b",
+      "path": "share/ca5d073dad40c1d5ce3fdb0c67c2f9e134867bdbea249919309772d85fbbc99b.png",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630,
+      "sizeBytes": 1213636,
+      "sourcePath": "assets/share/og.png"
+    },
+    "favicon": {
+      "digest": "sha256:feca0a96ee89d96a0b67e8714045aa30c075bd675ce378dfc200b15610871c25",
+      "path": "share/feca0a96ee89d96a0b67e8714045aa30c075bd675ce378dfc200b15610871c25.png",
+      "mime": "image/png",
+      "width": 512,
+      "height": 512,
+      "sizeBytes": 300291,
+      "sourcePath": "assets/share/favicon.png"
+    }
+  }
+}
